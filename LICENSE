@@ -1,0 +1,17 @@
+solvr
+Copyright (c) 2026 Solvrtech. All rights reserved.
+
+Permission is granted, free of charge, to any person obtaining a copy of the solvr binaries
+published at https://github.com/solvrtech/solvr to use them, and to copy and redistribute them
+unmodified, together with this notice and THIRD_PARTY_NOTICES.
+
+No other right is granted: not to modify, decompile or reverse engineer the binaries except as
+the law permits, and no right to the source code.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+The third-party components in the binaries are licensed under their own terms, listed in
+THIRD_PARTY_NOTICES.
